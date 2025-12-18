@@ -32,6 +32,21 @@ const config: Config = {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
       },
+          container: {
+        padding: "16px",
+        center: true,
+      },
+          fontFamily: {
+       industrial: ["Industrial", "sans-serif"],  // matches @font-face name
+       spaceGrotesk: ["var(--font-space)"],
+},
+backgroundImage: {
+        TokenomicsBg: "url('/assets/tokenomicbg.png')",
+         FaqsBg: "url('/assets/faqbg.png')",
+         StartedBg: "url('/assets/startedbg.png')",
+         HeroBg: "url('/assets/videomask.png')",
+         ChatBg: "url('/assets/chatbg.png')",
+      },
     },
   },
   plugins: [require("tailwindcss-animate")],
