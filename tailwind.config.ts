@@ -46,6 +46,7 @@ backgroundImage: {
          StartedBg: "url('/assets/startedbg.png')",
          HeroBg: "url('/assets/videomask.png')",
          ChatBg: "url('/assets/chatbg.png')",
+          LoginBg: "url('/assets/login-bg.png')",
       },
     },
   },
